@@ -1,0 +1,53 @@
+{
+  "name": "aseprite",
+  "version": "0.1.0",
+  "description": "Create and maintain Aseprite Lua scripts and .aseprite-extension packages.",
+  "author": {
+    "name": "[TODO: Author Name]",
+    "email": "[TODO: author@example.com]",
+    "url": "[TODO: https://github.com/author]"
+  },
+  "homepage": "https://www.aseprite.org/api/",
+  "repository": "[TODO: https://github.com/author/plugin]",
+  "license": "MIT",
+  "keywords": [
+    "aseprite",
+    "lua",
+    "pixel-art",
+    "sprites",
+    "extensions"
+  ],
+  "skills": "./skills/",
+  "hooks": "[TODO: ./hooks.json]",
+  "mcpServers": "[TODO: ./.mcp.json]",
+  "apps": "[TODO: ./.app.json]",
+  "interface": {
+    "displayName": "Aseprite",
+    "shortDescription": "Build Aseprite Lua scripts, extensions, and pixel art assets.",
+    "longDescription": "Adds guidance and starter tooling for creating Aseprite Lua scripts, menu commands, dialogs, pixel art PNG assets, Aseprite import scripts, and installable .aseprite-extension packages.",
+    "developerName": "[TODO: OpenAI]",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Code Generation",
+      "Image Generation",
+      "Write",
+      "Packaging"
+    ],
+    "websiteURL": "https://www.aseprite.org/api/",
+    "privacyPolicyURL": "[TODO: https://openai.com/policies/row-privacy-policy/]",
+    "termsOfServiceURL": "[TODO: https://openai.com/policies/row-terms-of-use/]",
+    "defaultPrompt": [
+      "Create an Aseprite extension with a menu command.",
+      "Create a 32x32 pixel art knight for Aseprite.",
+      "Package this Aseprite script as an extension."
+    ],
+    "brandColor": "#7D929E",
+    "composerIcon": "[TODO: ./assets/icon.png]",
+    "logo": "[TODO: ./assets/logo.png]",
+    "screenshots": [
+      "[TODO: ./assets/screenshot1.png]",
+      "[TODO: ./assets/screenshot2.png]",
+      "[TODO: ./assets/screenshot3.png]"
+    ]
+  }
+}
